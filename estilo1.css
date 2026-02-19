@@ -1,0 +1,55 @@
+.contenedor
+{
+    display: flex;
+    background-color: yellow;
+    flex-direction: row;
+    flex-wrap: wrap-reverse;
+    justify-content: center;
+    align-items: center;
+    padding: 10PX;
+    gap:10PX;
+
+}
+
+.contenedor div{
+    background-color: green;
+    width: 100px;
+    height: 100px;
+}
+*{margin: 10px;}
+.padre-grid
+{
+    background-color: green;
+    padding: 10px;
+    font-size: 25px;
+    display: grid; /* numeritos 1.2.3*/
+grid-template-columns: 1fr 1fr 1fr;/* 1 igualito a la otra*/
+grid-template-rows: 1fr 4fr /*pedaso 1 padaso 2 pedaso3 pedaso 4*/
+1fr;
+}
+.padre-grid .a {
+    background-color: brown;
+    grid-column: 1/4;
+    grid-row: 1/2;
+    text-align: center;
+}
+    .padre-grid .b {
+    background-color: orangered;
+     grid-column: 1/2;
+    grid-row: 2/3;
+}
+.padre-grid .c {
+    background-color: blue;
+     grid-column: 2/3;
+    grid-row: 2/3;
+}
+.padre-grid .d {
+    background-color: blueviolet;
+     grid-column: 3/4;
+    grid-row: 2/3;
+}
+.padre-grid .e {
+    background-color: aqua;
+     grid-column: 1/4;
+    grid-row: 3/3;
+}

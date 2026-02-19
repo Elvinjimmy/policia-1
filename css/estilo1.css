@@ -1,0 +1,14 @@
+h1{
+    background-color: yellow;
+    color: red;
+    
+}
+h2{
+    background-color: cyan;
+    color:blue;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+img{
+    width: 150px;
+    height: 150px ;
+}
